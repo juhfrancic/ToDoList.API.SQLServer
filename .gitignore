@@ -1,0 +1,40 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Build results
+bin/
+obj/
+Debug/
+Release/
+
+## Logs e cache
+*.log
+*.cache
+
+## SQLite / EF
+*.db
+*.db-shm
+*.db-wal
+Migrations/
+
+## Dependências temporárias
+*.dll
+*.pdb
+
+## Arquivos gerados
+staticwebassets/
+*.json.cache
+
+## Publicações
+publish/
+out/
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Sistema operacional
+Thumbs.db
+*.DS_Store
